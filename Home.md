@@ -22,7 +22,7 @@ The following technologies are used to build this project,
 * Node.js
 * Express
 * MySQL
-* HandlerBars
+* HandleBars
 
 
 
