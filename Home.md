@@ -16,5 +16,14 @@ The objectives of the above-mentioned system are followed,
 * Admin can manage doctor’s data easily.
 * Doctor can easily handle their appointments and schedules.
 
+## Technology Stack
+
+The following technologies are used to build this project,
+* Node.js
+* Express
+* MySQL
+* HandlerBars
+
+
 
 
